@@ -9,7 +9,8 @@ description: "Aturan dasar penulisan script, statement, comment, whitespace, str
 ---
 
 ## General
-Sebuah Perl script atau program terdiri dari satu atau lebih statements yang ditulis langsung tanpa perlu function `main()`. Statements diakhiri semi-colon, comments dimulai dengan simbol hash sampai akhir baris, dan whitespace tidak berpengaruh kecuali di dalam quoted strings. Double quotes atau single quotes bisa dipakai untuk literal strings, tetapi hanya double quotes yang meng-interpolate variables dan special characters seperti `\n`. Numbers tidak perlu quotes, dan parentheses untuk arguments milik functions boleh dipakai atau dihilangkan sesuai selera pribadi, kecuali sesekali untuk memperjelas precedence.
+Sintaks dasar Perl merupakan aturan penulisan yang digunakan ketika membuat program. Program Perl terdiri dari satu atau lebih pernyataan yang ditulis secara langsung di dalam skrip. Perl tidak mengharuskan program memiliki fungsi utama seperti main() pada beberapa bahasa pemrograman lainnya. Setiap pernyataan dalam Perl diakhiri dengan tanda titik koma (;), tanda ini digunakan untuk menunjukkan bahwa suatu pernyataan telah selesai. Selain itu, Perl menggunakan tanda pagar (#) untuk membuat komentar. Komentar dimulai dari tanda tersebut dan berlaku sampai akhir baris. Penggunaan spasi atau baris kosong pada umumnya tidak memengaruhi jalannya program. Namun, aturan tersebut berbeda ketika spasi atau pergantian baris berada di dalam teks yang diapit tanda kutip karena bagian tersebut akan dianggap sebagai isi teks.
+Perl dapat menggunakan tanda kutip tunggal maupun ganda untuk menuliskan teks. Perbedaannya adalah tanda kutip ganda dapat melakukan interpolasi variabel dan karakter khusus, seperti \n untuk membuat baris baru. Sementara itu, tanda kutip tunggal menampilkan isi teks secara literal. Angka juga dapat ditulis secara langsung tanpa tanda kutip. Dalam penulisan fungsi, tanda kurung dapat digunakan atau tidak digunakan sesuai kebutuhan. Tanda kurung hanya diperlukan pada keadaan tertentu untuk memperjelas urutan pengolahan.
 
 ## Attribute
 - Satu atau lebih statement tanpa function `main()`.
@@ -20,27 +21,39 @@ Sebuah Perl script atau program terdiri dari satu atau lebih statements yang dit
 - Parentheses pada arguments milik functions opsional.
 
 ## Example
+###  code snipet 1 (pernyataan perl diakhiri dengan titik koma)
+print "Hello, world";
 
-Conain of example of code
+###  code snipet 2 (Komentar diawali dengan simbol pagar (#) dan berlanjut hingga akhir baris)
+# This is a comment
 
-###  code snipet 1
+###  code snipet 3 (Spasi kosong tidak relevan)
+print
+    "Hello, world"
+    ;
 
-###  code snipet 2
+###  code snipet 4 (Tanda kutip ganda atau tanda kutip tunggal dapat digunakan di sekitar string literal)
+print "Hello, world";
+print 'Hello, world'; 
 
-###  code snipet 3
-
-###  code snipet 4
-
-###  code snipet 5
+###  code snipet 5 (Angka tidak perlu diberi tanda kutip)
+print 42;
 
 ## Security and Privacy
-
-Contain of information about security and privacy
+Dokumentasi sumber tidak membahas keamanan dan privasi sebagai pembahasan khusus pada materi sintaks dasar.
 
 ## Technical Summary
-Contain of information about tecnical things
-
+Sintaks dasar Perl mengatur penulisan pernyataan, komentar, teks, angka, spasi, dan penggunaan tanda kurung. Aturan tersebut menjadi dasar dalam menyusun program Perl.
 
 ## Spesifications
+- Setiap pernyataan diakhiri dengan ;.
+- Komentar diawali dengan #.
+- Tanda kutip tunggal dan ganda dapat digunakan untuk teks.
+- Interpolasi variabel dan karakter khusus berlaku pada tanda kutip ganda.
+- Angka tidak memerlukan tanda kutip.
 
-Contain of information about technology spesification
+## Compability
+Dokumentasi sumber tidak memberikan informasi khusus mengenai kompatibilitas versi Perl pada materi ini.
+
+## Reference
+Perl Documentation. (n.d.). perlintro – A brief introduction and overview of Perl. https://perldoc.perl.org/perlintro
