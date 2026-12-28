@@ -1,18 +1,24 @@
 ---
 date: 2026-12-24T09:00:00+07:00
-title: "title"
-group: ""
+title: "basic syntax overview"
+group: "perl"
 sorts: 1
 terms: "programing"
-owner: your name
-description: "content description"
+owner: istighfarini
+description: "Aturan dasar penulisan script, statement, comment, whitespace, string, numbers, dan parentheses di Perl."
 ---
 
 ## General
-Contain  general explanation
+Sebuah Perl script atau program terdiri dari satu atau lebih statements yang ditulis langsung tanpa perlu function `main()`. Statements diakhiri semi-colon, comments dimulai dengan simbol hash sampai akhir baris, dan whitespace tidak berpengaruh kecuali di dalam quoted strings. Double quotes atau single quotes bisa dipakai untuk literal strings, tetapi hanya double quotes yang meng-interpolate variables dan special characters seperti `\n`. Numbers tidak perlu quotes, dan parentheses untuk arguments milik functions boleh dipakai atau dihilangkan sesuai selera pribadi, kecuali sesekali untuk memperjelas precedence.
 
 ## Attribute
-Contain attribute of documentation
+- Satu atau lebih statement tanpa function `main()`.
+- Pemisah akhir statement: `;`.
+- Comment: `#` sampai akhir baris.
+- Whitespace diabaikan di luar quoted strings.
+- Double quotes meng-interpolate variable dan `\n`; single quotes literal.
+- Parentheses pada arguments milik functions opsional.
+
 ## Example
 
 Conain of example of code
